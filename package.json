@@ -1,0 +1,8 @@
+{
+  "name": "tv-bot",
+  "version": "1.0.0",
+  "main": "tradingview_bridge.js",
+  "dependencies": {
+    "@mathieuc/tradingview": "^3.5.1"
+  }
+}

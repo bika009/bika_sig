@@ -1,0 +1,10 @@
+language = "python"
+run = "python3 main.py"
+
+[nix]
+  packages = [
+    "python39",
+    "nodejs-18_x",
+    "openssl",
+    "git"
+  ]
